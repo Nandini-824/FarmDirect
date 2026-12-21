@@ -1,25 +1,25 @@
+
 # 🌾 FarmDirect – Smart Farmer-to-Consumer Marketplace
 
 ### Empowering Farmers. Connecting Consumers.
 
 A smart digital marketplace connecting farmers directly with consumers, promoting transparent pricing, easy crop discovery, and better agricultural market accessibility.
 
-\<p align="center">   \<a href="[https://farmdirectv1.vercel.app/](https://farmdirectv1.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live%20Website-Visit%20FarmDirect-15803D?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Website-Visit%20FarmDirect-15803D?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Website"/>   \</a> \</p>
+[![Live Website](https://img.shields.io/badge/Live_Website-Visit_FarmDirect-15803D?style=for-the-badge&logo=vercel&logoColor=white)](https://farmdirectv1.vercel.app/)
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square\&logo=react\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Firebase-Backend-FFCA28?style=flat-square&logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-Backend-FFCA28?style=flat-square\&logo=firebase\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Cloudinary-Image%20Management-3448C5?style=flat-square&logo=cloudinary&logoColor=white](https://img.shields.io/badge/Cloudinary-Image%20Management-3448C5?style=flat-square\&logo=cloudinary\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Vercel-Deployed-black?style=flat-square&logo=vercel](https://img.shields.io/badge/Vercel-Deployed-black?style=flat-square\&logo=vercel)"/>
-\</p>
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-Backend-FFCA28?style=flat-square&logo=firebase)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-Image_Management-3448C5?style=flat-square&logo=cloudinary)
+![Vercel](https://img.shields.io/badge/Vercel-Deployed-black?style=flat-square&logo=vercel)
 
 ---
 
 ## 🌐 Live Application
 
-🚀 **Experience FarmDirect:** [Visit Live Website](https://farmdirectv1.vercel.app/)
+**Experience FarmDirect:** [Visit Live Website](https://farmdirectv1.vercel.app/)
 
 ---
+
 
 ## 📌 About the Project
 
